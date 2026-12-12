@@ -1122,17 +1122,17 @@ http://stream.chantefrance.com/cf-60
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://www.radioking.com/play/alternative-radio-1
 
-#EXTINF:-1 tvg-id="France_43" tvg-name="PulsRadio Trance" tvg-logo="https://www.pulsradio.com/apple-icon-120x120.png" group-title="France",PulsRadio Trance
+#EXTINF:-1 tvg-id="France_43" tvg-name="RTL" tvg-logo="https://duckduckgo.com/i/035a5e15d396c67a.png" group-title="France",RTL
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8
+
+#EXTINF:-1 tvg-id="France_44" tvg-name="PulsRadio Trance" tvg-logo="https://www.pulsradio.com/apple-icon-120x120.png" group-title="France",PulsRadio Trance
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://213.251.190.165/pulstranceHD.mp3
 
-#EXTINF:-1 tvg-id="France_44" tvg-name="Skyrock Klassics" tvg-logo="https://skyrock.fm/favicon.ico" group-title="France",Skyrock Klassics
+#EXTINF:-1 tvg-id="France_45" tvg-name="Skyrock Klassics" tvg-logo="https://skyrock.fm/favicon.ico" group-title="France",Skyrock Klassics
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://icecast.skyrock.net/s/klassiks_aac_64k?tvr_name=radiofr&tvr_section1=64aac
-
-#EXTINF:-1 tvg-id="France_45" tvg-name="RTL" tvg-logo="https://duckduckgo.com/i/035a5e15d396c67a.png" group-title="France",RTL
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8
 
 #EXTINF:-1 tvg-id="France_46" tvg-name="Jazzradio.fr Jazz & Classique" tvg-logo="" group-title="France",Jazzradio.fr Jazz & Classique
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1288,17 +1288,17 @@ http://streams.ffh.de/ffhchannels/mp3/hqeurodance.m3u
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://0n-90s.radionetz.de/0n-90s.mp3
 
-#EXTINF:-1 tvg-id="Germany_32" tvg-name="i love radio - hip hop turnup" tvg-logo="https://www.iloveradio.de/favicon.ico" group-title="Germany",i love radio - hip hop turnup
+#EXTINF:-1 tvg-id="Germany_32" tvg-name="Bayern 3" tvg-logo="https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=512" group-title="Germany",Bayern 3
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://dispatcher.rndfnk.com/br/br3/live/mp3/mid
+
+#EXTINF:-1 tvg-id="Germany_33" tvg-name="i love radio - hip hop turnup" tvg-logo="https://www.iloveradio.de/favicon.ico" group-title="Germany",i love radio - hip hop turnup
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream02.iloveradio.de/iloveradio13.mp3?hadpreroll
 
-#EXTINF:-1 tvg-id="Germany_33" tvg-name="RADIO BOB! BOBs Metal" tvg-logo="" group-title="Germany",RADIO BOB! BOBs Metal
+#EXTINF:-1 tvg-id="Germany_34" tvg-name="RADIO BOB! BOBs Metal" tvg-logo="" group-title="Germany",RADIO BOB! BOBs Metal
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://streams.radiobob.de/bob-metal/mp3-192/streams.radiobob.de/
-
-#EXTINF:-1 tvg-id="Germany_34" tvg-name="Bayern 3" tvg-logo="https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=512" group-title="Germany",Bayern 3
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://dispatcher.rndfnk.com/br/br3/live/mp3/mid
 
 #EXTINF:-1 tvg-id="Germany_35" tvg-name="Sunshine Live - Lounge" tvg-logo="" group-title="Germany",Sunshine Live - Lounge
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -1492,10 +1492,6 @@ https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://streams.80s80s.de/dm/mp3-192/streams.80s80s.de/
 
-#EXTINF:-1 tvg-id="Germany_83" tvg-name="OLDIE ANTENNE" tvg-logo="https://www.oldie-antenne.de/logos/oldie-antenne/apple-touch-icon.png" group-title="Germany",OLDIE ANTENNE
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://s1-webradio.oldie-antenne.de/oldie-antenne?aw_0_1st.playerid=OldieAntenneWebPlayer
-
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Greece",Greece
 #EXTGRP:Greece
 
@@ -1651,13 +1647,13 @@ http://188.165.11.30:4420/live.mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://oxygenmusic.hu:8443/oxygenclassicrock
 
-#EXTINF:-1 tvg-id="Hungary_17" tvg-name="Mercy Rádió - Mulatós" tvg-logo="http://mercyradio.eu/wp-content/uploads/2014/02/fredy-mediapartner.png" group-title="Hungary",Mercy Rádió - Mulatós
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-http://stream.mercyradio.eu/mulatos.mp3
-
-#EXTINF:-1 tvg-id="Hungary_18" tvg-name="Danubius Rádió" tvg-logo="https://www.danubiusradio.hu/logo192.png" group-title="Hungary",Danubius Rádió
+#EXTINF:-1 tvg-id="Hungary_17" tvg-name="Danubius Rádió" tvg-logo="https://www.danubiusradio.hu/logo192.png" group-title="Hungary",Danubius Rádió
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://stream.danubiusradio.hu/danubius_128k
+
+#EXTINF:-1 tvg-id="Hungary_18" tvg-name="Mercy Rádió - Mulatós" tvg-logo="http://mercyradio.eu/wp-content/uploads/2014/02/fredy-mediapartner.png" group-title="Hungary",Mercy Rádió - Mulatós
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://stream.mercyradio.eu/mulatos.mp3
 
 #EXTINF:-1 tvg-id="Hungary_19" tvg-name="Klubrádió - Zebrádió" tvg-logo="https://zebradio.klubradio.hu/static/frontend/icon/logo.png" group-title="Hungary",Klubrádió - Zebrádió
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -2025,13 +2021,13 @@ https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/stream01/streamPlayl
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://streaming.centrosuono.com:8000/cssport.mp3
 
-#EXTINF:-1 tvg-id="Italy_14" tvg-name="Radio Kiss Kiss Napoli" tvg-logo="" group-title="Italy",Radio Kiss Kiss Napoli
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://wma08.fluidstream.net:3612/;listen.m3u
-
-#EXTINF:-1 tvg-id="Italy_15" tvg-name="Radio Kiss Kiss Italia" tvg-logo="https://kisskissitalia.it/wp-content/uploads/2021/07/cropped-favicon-kisskissitalia-180x180.png" group-title="Italy",Radio Kiss Kiss Italia
+#EXTINF:-1 tvg-id="Italy_14" tvg-name="Radio Kiss Kiss Italia" tvg-logo="https://kisskissitalia.it/wp-content/uploads/2021/07/cropped-favicon-kisskissitalia-180x180.png" group-title="Italy",Radio Kiss Kiss Italia
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 https://wma06.fluidstream.net:3614/;listen.m3u
+
+#EXTINF:-1 tvg-id="Italy_15" tvg-name="Radio Kiss Kiss Napoli" tvg-logo="" group-title="Italy",Radio Kiss Kiss Napoli
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://wma08.fluidstream.net:3612/;listen.m3u
 
 #EXTINF:-1 tvg-id="Italy_16" tvg-name="R101 FM" tvg-logo="http://www.r101.it/favicon_7.ico?v=1722509814243" group-title="Italy",R101 FM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -2132,6 +2128,10 @@ http://edge.radiomontecarlo.net/rmcweb020
 #EXTINF:-1 tvg-id="Italy_40" tvg-name="Radio Italia Anni 60 - Trentino Alto Adige" tvg-logo="http://www.radioitaliaanni60.it/templates/enar/images/favicon/apple-touch-icon-120x120.png" group-title="Italy",Radio Italia Anni 60 - Trentino Alto Adige
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://ice10.fluidstream.net/anni60tn.aac
+
+#EXTINF:-1 tvg-id="Italy_41" tvg-name="RAI 2" tvg-logo="" group-title="Italy",RAI 2
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+https://icestreaming.rai.it/2.mp3
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Jamaica",Jamaica
 #EXTGRP:Jamaica
@@ -3164,6 +3164,10 @@ http://strm112.1.fm/ambientpsy_mobile_mp3
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://strm112.1.fm/dance_mobile_mp3
 
+#EXTINF:-1 tvg-id="Switzerland_19" tvg-name="1.FM - Ibiza Chill Tropical" tvg-logo="" group-title="Switzerland",1.FM - Ibiza Chill Tropical
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+http://strm112.1.fm/ibizachill_mobile_mp3?aw_0_req.gdpr=true
+
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Syrian Arab Republic",Syrian Arab Republic
 #EXTGRP:Syrian Arab Republic
 
@@ -3416,10 +3420,6 @@ https://noasrv.caster.fm:10034/stream
 #EXTINF:-1 tvg-id="The Russian Federation_43" tvg-name="Радио Рекорд Нафталин FM" tvg-logo="http://radiorecord.ru/local/templates/record/assets/build/favicon-set/apple-touch-icon.png" group-title="The Russian Federation",Радио Рекорд Нафталин FM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 http://radiorecord.hostingradio.ru/naft96.aacp
-
-#EXTINF:-1 tvg-id="The Russian Federation_44" tvg-name="Русское Радио" tvg-logo="" group-title="The Russian Federation",Русское Радио
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-https://rusradio.hostingradio.ru/rusradio128.mp3
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="The United Arab Emirates",The United Arab Emirates
 #EXTGRP:The United Arab Emirates
